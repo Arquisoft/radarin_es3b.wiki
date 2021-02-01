@@ -6,7 +6,7 @@ Rocío Cenador Martínez, Antonio Suárez Crespo, Diego Tomás Nosti, Luis Lomba
 
 Acuerdos adoptados para la proxima sesión:
 
-Cada uno deberña informarse sobre las tecnologías que serán usadas y compartir lo que aprenda con el resto.
+Cada uno deberá informarse sobre las tecnologías que serán usadas y compartir lo que aprenda con el resto.
 
 Revisión acuerdos adoptados en la sesión anterior:
 
