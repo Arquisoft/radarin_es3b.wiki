@@ -14,6 +14,7 @@ Antonio Suárez y María Suárez: Apartado 1
 Enrique Vera y Luis Lomba: Apartado 3
 
 Rocío Cenador, Diego Tomás y Lucía Gutierrez: Apartado 2 y glosario
+https://github.com/Arquisoft/radarin_es3b/issues/4#issue-803362888
 
 Revisión acuerdos adoptados en la sesión anterior:
 
