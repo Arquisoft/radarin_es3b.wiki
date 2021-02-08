@@ -1,0 +1,20 @@
+
+08/02/2021
+
+Participantes:
+
+Rocío Cenador Martínez, Antonio Suárez Crespo, Diego Tomás Nosti, Luis Lomba Martínez, María Suárez Hevia, Lucía Gutiérrez Búa, Enrique Vera Cueto
+
+Acuerdos adoptados para la proxima sesión:
+
+Por grupos menores se deberá in desarrollando un esbozo de los tres primeros apartados de la documentacion y del glosario:
+
+Antonio Suárez y María Suárez: Apartado 1
+
+Enrique Vera y Luis Lomba: Apartado 3
+
+Rocío Cenador, Diego Tomás y Lucía Gutierrez: Apartado 2 y glosario
+
+Revisión acuerdos adoptados en la sesión anterior:
+
+
