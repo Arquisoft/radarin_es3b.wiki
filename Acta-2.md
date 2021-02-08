@@ -10,6 +10,7 @@ Acuerdos adoptados para la proxima sesión:
 Por grupos menores se deberá in desarrollando un esbozo de los tres primeros apartados de la documentacion y del glosario:
 
 Antonio Suárez y María Suárez: Apartado 1
+https://github.com/Arquisoft/radarin_es3b/issues/1#issue-803355357
 
 Enrique Vera y Luis Lomba: Apartado 3
 
