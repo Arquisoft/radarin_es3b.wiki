@@ -30,7 +30,7 @@ Design Decisions: Luis Lomba Martínez (https://github.com/Arquisoft/radarin_es3
 
 Quality Requirements: Antonio Suárez Crespo (https://github.com/Arquisoft/radarin_es3b/issues/15#issue-812132457)
 
-Risks and Technical Debts: María Suárez Hevia
+Risks and Technical Debts: María Suárez Hevia (https://github.com/Arquisoft/radarin_es3b/issues/16#issue-812133667)
 
 
 ## Revisión acuerdos adoptados en la sesión anterior:  
