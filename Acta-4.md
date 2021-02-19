@@ -20,7 +20,7 @@ Solution Strategy: Enrique Vera Cueto (https://github.com/Arquisoft/radarin_es3b
 
 Building Block View: Todos
 
-Runtime View: Rocio Cenador Martínez
+Runtime View: Rocio Cenador Martínez (https://github.com/Arquisoft/radarin_es3b/issues/17#issue-812134399)
 
 Deployment View: Lucía Gutiérrez Búa.
 
