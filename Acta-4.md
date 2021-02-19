@@ -24,7 +24,7 @@ Runtime View: Rocio Cenador Martínez (https://github.com/Arquisoft/radarin_es3b
 
 Deployment View: Lucía Gutiérrez Búa (https://github.com/Arquisoft/radarin_es3b/issues/12#issue-812125372)
 
-Cross-cutting Concepts: Diego Tomás Martínez
+Cross-cutting Concepts: Diego Tomás Martínez (https://github.com/Arquisoft/radarin_es3b/issues/13#issue-812130614)
 
 Design Decisions: Luis Lomba Martínez
 
