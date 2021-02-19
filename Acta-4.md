@@ -22,7 +22,7 @@ Building Block View: Todos
 
 Runtime View: Rocio Cenador Martínez (https://github.com/Arquisoft/radarin_es3b/issues/17#issue-812134399)
 
-Deployment View: Lucía Gutiérrez Búa.
+Deployment View: Lucía Gutiérrez Búa (https://github.com/Arquisoft/radarin_es3b/issues/12#issue-812125372)
 
 Cross-cutting Concepts: Diego Tomás Martínez
 
@@ -35,5 +35,5 @@ Risks and Technical Debts: María Suárez Hevia
 
 ## Revisión acuerdos adoptados en la sesión anterior:  
 
-Todo el mundo tiene sus pods hechos y se ha mirado el funcionamientod e react y solid.
+Todo el mundo tiene sus pods hechos y se ha mirado el funcionamiento de react y solid.
 
