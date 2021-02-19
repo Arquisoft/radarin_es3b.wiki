@@ -5,8 +5,11 @@
 Rocío Cenador Martínez, Antonio Suárez Crespo, Diego Tomás Nosti, Luis Lomba Martínez, María Suárez Hevia, Lucía Gutiérrez Búa, Enrique Vera Cueto
 
 ## Tareas realizadas:
+
 1. Ponerse de acuerdo con el patrón de ramas a usar.
+
 2. Comenzar a realizar la documentación de los apartados restantes
+
 3. Entender el funcionamiento del proyecto base
 
 ## Acuerdos adoptados para la próxima sesión:
@@ -14,12 +17,19 @@ Rocío Cenador Martínez, Antonio Suárez Crespo, Diego Tomás Nosti, Luis Lomba
 Documentación:
 
 Solution Strategy: Enrique Vera Cueto
+
 Building Block View: Todos
+
 Runtime View: Rocio Cenador Martínez
+
 Deployment View: Lucía Gutiérrez Búa.
+
 Cross-cutting Concepts: Diego Tomás Martínez
+
 Design Decisions: Luis Lomba Martínez
+
 Quality Requirements: Antonio Suárez Crespo
+
 Risks and Technical Debts: María Suárez Hevia
 
 
