@@ -26,7 +26,7 @@ Deployment View: Lucía Gutiérrez Búa (https://github.com/Arquisoft/radarin_es
 
 Cross-cutting Concepts: Diego Tomás Martínez (https://github.com/Arquisoft/radarin_es3b/issues/13#issue-812130614)
 
-Design Decisions: Luis Lomba Martínez
+Design Decisions: Luis Lomba Martínez (https://github.com/Arquisoft/radarin_es3b/issues/14#issue-812131318)
 
 Quality Requirements: Antonio Suárez Crespo
 
