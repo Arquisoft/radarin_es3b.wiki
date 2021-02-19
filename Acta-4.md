@@ -28,7 +28,7 @@ Cross-cutting Concepts: Diego Tomás Martínez (https://github.com/Arquisoft/rad
 
 Design Decisions: Luis Lomba Martínez (https://github.com/Arquisoft/radarin_es3b/issues/14#issue-812131318)
 
-Quality Requirements: Antonio Suárez Crespo
+Quality Requirements: Antonio Suárez Crespo (https://github.com/Arquisoft/radarin_es3b/issues/15#issue-812132457)
 
 Risks and Technical Debts: María Suárez Hevia
 
