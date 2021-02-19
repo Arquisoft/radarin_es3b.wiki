@@ -16,7 +16,7 @@ Rocío Cenador Martínez, Antonio Suárez Crespo, Diego Tomás Nosti, Luis Lomba
 
 Documentación:
 
-Solution Strategy: Enrique Vera Cueto
+Solution Strategy: Enrique Vera Cueto (https://github.com/Arquisoft/radarin_es3b/issues/10#issue-812122041)
 
 Building Block View: Todos
 
