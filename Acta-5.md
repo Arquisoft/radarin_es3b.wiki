@@ -33,10 +33,22 @@ Rocío Cenador Martínez, María Suárez Hevia, Lucía Gutiérrez Búa, Enrique 
 
 ## Acuerdos adoptados para la próxima sesión:
 
+Rocío Cenador Martínez: https://github.com/Arquisoft/radarin_es3b/issues/38, https://github.com/Arquisoft/radarin_es3b/issues/36
 
+María Suárez Hevia: https://github.com/Arquisoft/radarin_es3b/issues/40, https://github.com/Arquisoft/radarin_es3b/issues/39
+
+Enrique Vera Cueto: https://github.com/Arquisoft/radarin_es3b/issues/35
+
+Lucia Gutierrez Búa: https://github.com/Arquisoft/radarin_es3b/issues/34
+
+Luis Lomba Martínez: https://github.com/Arquisoft/radarin_es3b/issues/45
+
+
+
+Todos:https://github.com/Arquisoft/radarin_es3b/issues/42
 
 
 
 ## Revisión acuerdos adoptados en la sesión anterior:  
 
-Hacen falta correcciones en algunos apartados de la documentación: 
+Hacen falta correcciones en algunos apartados de la documentación.
