@@ -14,7 +14,7 @@ Rocío Cenador Martínez, María Suárez Hevia, Lucía Gutiérrez Búa, Enrique 
 
    Se eligió SolidCommunity como proovedor de pods.
 
-   La documentación se hará en inglés y en arc32
+   La documentación se hará en inglés y en arc42
 
    La localización de los usuarios se guardará en la base de MongoDB, el resto de la información en los pods de los usuarios
 
