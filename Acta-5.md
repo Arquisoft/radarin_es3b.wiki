@@ -12,7 +12,7 @@ Rocío Cenador Martínez, María Suárez Hevia, Lucía Gutiérrez Búa, Enrique 
 
    Se usará React Native para programar la aplicación movil
 
-   Se eligió SolidCommunity como proovedor de pods.
+   Se eligió SolidCommunity como proveedor de pods.
 
    La documentación se hará en inglés y en arc42
 
