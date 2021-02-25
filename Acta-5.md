@@ -6,7 +6,7 @@ Rocío Cenador Martínez, María Suárez Hevia, Lucía Gutiérrez Búa, Enrique 
 
 ## Tareas realizadas:
 
-Decisiones tomadas en las anteriores sesiones que no se han reflejado en sus actas:
+### Decisiones tomadas en las anteriores sesiones que no se han reflejado en sus actas:
 
    Se usará JavaScript con la librería React para programar la aplicación.
 
@@ -21,7 +21,7 @@ Decisiones tomadas en las anteriores sesiones que no se han reflejado en sus act
    Se tiene una rama Develop para integrar los cambios antes de añadirlos a la rama principal
 
 
-Decisiones tomadas en el acta actual:
+### Decisiones tomadas en el acta actual:
   
   Se ha elegido MVC para la arquitectura del proyecto.
 
