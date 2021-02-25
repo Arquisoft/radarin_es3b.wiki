@@ -2,7 +2,7 @@
 
 ## Participantes:
 
-Rocío Cenador Martínez, María Suárez Hevia, Lucía Gutiérrez Búa, Enrique Vera Cueto
+Rocío Cenador Martínez, María Suárez Hevia, Lucía Gutiérrez Búa, Enrique Vera Cueto, Luis Lomba Martínez
 
 ## Tareas realizadas:
 
