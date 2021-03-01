@@ -38,7 +38,7 @@ Enrique Vera Cueto: https://github.com/Arquisoft/radarin_es3b/issues/56
 
 Rocio Cenador Martínez, Lucía Gutiérrez Búa, Diego Tomás Martínez, Luis Lomba Martínez: https://github.com/Arquisoft/radarin_es3b/issues/57
 
-Dichos issues son de cara a dos semanas, para la proxima reunión se deberá tener un avance lo suficientemente grande como para empezar  a iniciar la integración de las partes
+Dichos issues son de cara a dos semanas, para la proxima reunión se deberá tener un avance lo suficientemente grande como para empezar la integración de las partes
 
 
 
