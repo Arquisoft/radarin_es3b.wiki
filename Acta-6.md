@@ -49,4 +49,5 @@ Dichos issues son de cara a dos semanas, para la proxima reunión se deberá ten
 
 ## Revisión acuerdos adoptados en la sesión anterior:  
 
+Sin realizar:
 https://github.com/Arquisoft/radarin_es3b/issues/46 y https://github.com/Arquisoft/radarin_es3b/issues/45 (este faltó por fuerzas de causa mayor de la persona implicada)
