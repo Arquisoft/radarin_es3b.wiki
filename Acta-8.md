@@ -13,11 +13,14 @@ Asignación de tareas para la próxima semana.
 ## Acuerdos adoptados para la próxima sesión:
 Antonio Suárez Crespo:
 * Revisar la vista de la aplicación: https://github.com/Arquisoft/radarin_es3b/issues/124
+
 Enrique Vera Cueto y Luis Lomba Martínez:
 * Radio de la localización: https://github.com/Arquisoft/radarin_es3b/issues/118
 * Borrar la localización: https://github.com/Arquisoft/radarin_es3b/issues/120
 * Notificaciones mapa: https://github.com/Arquisoft/radarin_es3b/issues/121
+
 María Suárez Hevia, Rocío Cenador Martínez y Lucía Gutiérrez Búa:
 * Conectar la sesión de solid con mongoDB y el mapa: https://github.com/Arquisoft/radarin_es3b/issues/122
+
 Diego Tomás Nosti:
 * Investigar cómo usar el chat del POD de SOLID: https://github.com/Arquisoft/radarin_es3b/issues/124
