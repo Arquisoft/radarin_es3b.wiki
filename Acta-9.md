@@ -18,6 +18,7 @@ Características de la aplicación para facilitar el encuentro entre amigos:
 
 ## Acuerdos adoptados para la próxima sesión:
 Investigar sobre notificaciones con React a través del navegador  
+https://github.com/Arquisoft/radarin_es3b/issues/129  
 Actualizar la documentación  
 https://github.com/Arquisoft/radarin_es3b/issues/126  
 https://github.com/Arquisoft/radarin_es3b/issues/123
