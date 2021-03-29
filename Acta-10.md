@@ -6,7 +6,7 @@ Rocío Cenador Martínez, Antonio Suárez Crespo, María Suárez Hevia, Lucía G
 ## Tareas realizadas:  
 Revisión del estado de desarrollo de la aplicación  
 Comprobación de localización de todos los miembros del grupo  
-Base de datos separada de la de Heroku para desarrollo en local común 
+Base de datos separada de la de Heroku para desarrollo en local común   
 Solución de problemas con las extensiones de Chrome   
 
 ## Decisiones tomadas en el acta actual:  
