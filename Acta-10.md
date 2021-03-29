@@ -13,7 +13,7 @@ Uso de hooks para la comunicación con Solid
 Posponer el chequeo de amistad mutua para permitir localizar a un amigo Solid  
 
 ## Acuerdos adoptados para la próxima sesión:  
-Interfaz de usuario - Antonio  
+Interfaz de usuario - Antonio  (https://github.com/Arquisoft/radarin_es3b/issues/125)  
 Refrescar mapa y mejorar base de datos - Enrique  (https://github.com/Arquisoft/radarin_es3b/issues/133)  
 Administración y monitorización - Luis y Rocío  (https://github.com/Arquisoft/radarin_es3b/issues/134)  
 Tests - Maria  (https://github.com/Arquisoft/radarin_es3b/issues/132)  
