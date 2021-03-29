@@ -14,7 +14,7 @@ Posponer el chequeo de amistad mutua para permitir localizar a un amigo Solid
 
 ## Acuerdos adoptados para la próxima sesión:  
 Interfaz de usuario - Antonio  
-Refrescar mapa y mejorar base de datos - Enrique  
+Refrescar mapa y mejorar base de datos - Enrique  (https://github.com/Arquisoft/radarin_es3b/issues/133)  
 Administración y monitorización - Luis y Rocío  (https://github.com/Arquisoft/radarin_es3b/issues/134)  
 Tests - Maria  
 Notificaciones - Lucía  
