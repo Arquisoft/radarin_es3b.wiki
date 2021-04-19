@@ -18,3 +18,4 @@ Explicación detallada de componentes Nav, MyDrawer y Contenedor (GUI)
 Crear nuevo documento en la base de datos para registrar el histórico de los usuarios  
 Priorizar la creación de tests y la resolución de bugs actuales  
 Funcionalidad del administrador: banear un usuario de la aplicación  
+Issues: #195, #196, #197, #198, #200, #201
