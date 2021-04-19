@@ -18,4 +18,10 @@ Explicación detallada de componentes Nav, MyDrawer y Contenedor (GUI)
 Crear nuevo documento en la base de datos para registrar el histórico de los usuarios  
 Priorizar la creación de tests y la resolución de bugs actuales  
 Funcionalidad del administrador: banear un usuario de la aplicación  
-Issues: #195, #196, #197, #198, #200, #201
+## Compromisos:    
+Luis: (https://github.com/Arquisoft/radarin_es3b/issues/195)  
+Luis: (https://github.com/Arquisoft/radarin_es3b/issues/196)  
+Luis: (https://github.com/Arquisoft/radarin_es3b/issues/197)  
+Luis: (https://github.com/Arquisoft/radarin_es3b/issues/198)  
+Luis: (https://github.com/Arquisoft/radarin_es3b/issues/200)  
+Luis: (https://github.com/Arquisoft/radarin_es3b/issues/201)  
