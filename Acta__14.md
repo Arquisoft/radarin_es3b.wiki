@@ -20,8 +20,8 @@ Priorizar la creación de tests y la resolución de bugs actuales
 Funcionalidad del administrador: banear un usuario de la aplicación  
 ## Compromisos:    
 Luis: (https://github.com/Arquisoft/radarin_es3b/issues/195)  
-Luis: (https://github.com/Arquisoft/radarin_es3b/issues/196)  
-Luis: (https://github.com/Arquisoft/radarin_es3b/issues/197)  
-Luis: (https://github.com/Arquisoft/radarin_es3b/issues/198)  
-Luis: (https://github.com/Arquisoft/radarin_es3b/issues/200)  
-Luis: (https://github.com/Arquisoft/radarin_es3b/issues/201)  
+Kike: (https://github.com/Arquisoft/radarin_es3b/issues/196)  
+Lucía: (https://github.com/Arquisoft/radarin_es3b/issues/197)  
+María, Rocío y Antonio: (https://github.com/Arquisoft/radarin_es3b/issues/198)  
+Todos: (https://github.com/Arquisoft/radarin_es3b/issues/200)  
+Todos: (https://github.com/Arquisoft/radarin_es3b/issues/201)  
