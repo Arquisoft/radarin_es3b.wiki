@@ -14,6 +14,6 @@ Revisión del bug de las vistas.
 
 ## Acuerdos adoptados para la próxima sesión:
 Reunión antes del simulacro de presentación, y preparación de powerpoint  
-Actualizar la documentación  
+Actualizar la documentación: https://github.com/Arquisoft/radarin_es3b/issues/239  
 Avanzar con la encapsulación de la aplicación para móvil  
 Wiki con manual de usuario para la descarga de la aplicación móvil
