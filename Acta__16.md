@@ -14,5 +14,5 @@ Edición de nuevos diagramas de runtime view
 Arreglo de bugs css  
 
 ## Acuerdos adoptados
-Preparar un archivo powerpoint para presentar la aplicación  
-Preparar un vídeo con demo de las diferentes funcionalidades de la aplicación  
+Preparar un archivo powerpoint para presentar la aplicación: https://github.com/Arquisoft/radarin_es3b/issues/237  
+Preparar un vídeo con demo de las diferentes funcionalidades de la aplicación: https://github.com/Arquisoft/radarin_es3b/issues/238  
