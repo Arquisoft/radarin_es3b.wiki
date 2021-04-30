@@ -8,7 +8,7 @@ Lucía Gutiérrez Búa
 Enrique Vera Cueto  
 
 ## Tareas realizadas
-Búsqueda de soluciones para el problema del popup dentro del WebView  
+Búsqueda de soluciones para el problema del popup dentro del WebView: https://github.com/Arquisoft/radarin_es3b/issues/232  
 Prueba de diferentes implementaciones de login para adaptar a aplicación móvil  
 Edición de nuevos diagramas de runtime view  
 Arreglo de bugs css  
